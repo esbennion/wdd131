@@ -95,7 +95,7 @@ nav {
 main {
     flex:1;
     padding: 1rem;
-    max-width: 800px;
+    max-width: 1600px;
     margin: 0 auto;
     width: 100%;
 }
@@ -111,6 +111,18 @@ section{
     border: 1px solid #ccc;
     border-radius: 3px;
     background-color: #ccd6e0;
+}
+
+.res-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 1rem;
+}
+
+.res-grid img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
 }
 
 figure img {

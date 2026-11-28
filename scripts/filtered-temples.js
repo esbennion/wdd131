@@ -104,9 +104,7 @@ const temples = [
         dedicated: "2019, March, 10",
         area: 37000,
         imageUrl:
-            "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/rome-italy/400x250/rome-italy-temple-exterior-2-1416670-wallpaper.jpg",
-        width: 400,
-        height: 250
+            "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2642-main.jpg",
     },
     {
         templeName: "Salt Lake City Utah",
@@ -114,7 +112,7 @@ const temples = [
         dedicated: "1893, April, 6",
         area: 253015,
         imageUrl:
-            "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/salt-lake-city-utah/400x250/salt-lake-city-utah-temple-exterior-2-1416672-wallpaper.jpg",
+            "https://churchofjesuschristtemples.org/assets/img/temples/salt-lake-temple/salt-lake-temple-74690-thumb.jpg",
         width: 400,
         height: 250
     },
@@ -124,7 +122,7 @@ const temples = [
         dedicated: "1980, October, 27",
         area: 52000,
         imageUrl:
-            "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/tokyo-japan/400x250/tokyo-japan-temple-exterior-2-1416673-wallpaper.jpg",
+            "https://churchofjesuschristtemples.org/assets/img/temples/tokyo-japan-temple/tokyo-japan-temple-26340-main.jpg",
         width: 400,
         height: 250
     }
