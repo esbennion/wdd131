@@ -131,7 +131,7 @@ const temples = [
 ];
 
 createTempleCards(temples);
-const homeButton = document.querySelector("#home-button");
+const homeButton = document.querySelector("#home");
 const oldTemplesButton = document.querySelector("#old-temples");
 const newTemplesButton = document.querySelector("#new-temples");
 const smallTemplesButton = document.querySelector("#small-temples");
@@ -161,9 +161,9 @@ largeTemplesButton.addEventListener("click", () => {
     createTempleCards(largeTemples);
 });
 
-function createTempleCards(filtetredTemples) {
+function createTempleCards(filteredTemples) {
     document.querySelector(".res-grid").innerHTML = ""; 
-    filtetredTemples.forEach((temple) => {
+    filteredTemples.forEach((temple) => {
         let card = document.createElement("section");
         let name= document.createElement("h3");
         let location = document.createElement("p");
