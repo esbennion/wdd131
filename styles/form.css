@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+h1 {
+    color: navy;
+    text-decoration: underline;
+}
+form {
+    background: #f4f4f4;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+}
+
+fieldset {
+    margin-top: 1rem;
+}
+
+.wf1 {
+    margin:2rem 0;
+    border: 1px solid black;
+    border-radius:6px;
+    padding: 0.5rem 2%;
+}
+
+.wf1 legend {
+    color: blue;
+    padding: 0.5rem;
+}
+
+.wf1 label {
+    display: block;
+    padding-top: 1rem;
+    color: maroon;
+}
+
+.wf1 input[type="text"],
+.wf1 input[type="radio"],
+.wf1 input[type="date"],
+.wf1 select,
+.wf1 textarea {
+    background-color: rgb(205, 225, 231);
+    display: block;
+    border-radius: 6px;
+    color: #555;
+    width: 100%;
+    max-width: 400px;
+}
+
+.wf1 input[type="submit"]{
+    border: none;
+    background-color: navy;
+    color:white;
+    border-radius: 6px;
+    max-width: 425px;
+    width: 92%;
+    margin: 1.5rem 4% 1rem 4%;
+}
+
+.wf1 input:required {
+    border-left: solid 6px red;
+}
+
+.wf1 input:required:valid {
+    border-left: solid 6px green;
+}
+
+footer {
+    background-color: #1c355e;
+    color: white;
+    text-align: center;
+    padding: 0.25px;
+    border-bottom: 1px solid #2b4c7e;
+}
