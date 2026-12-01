@@ -1,5 +1,3 @@
-alert("form.js is connected");
-
 const currentYear = document.querySelector("#currentyear");
 if (currentYear) {
     currentYear.textContent = new Date().getFullYear();
