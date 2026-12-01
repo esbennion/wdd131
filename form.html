@@ -16,8 +16,8 @@
     <main>
     <form method="get" action="review.html" class="wf1">
         <fieldset>
-            <legend for="productName">Product Name</legend>
-            <select id="productName" name="productName" required>
+            <legend>Product Name</legend>
+            <label><select id="productName" name="productName" required></label>
                 <option value="" disabled selected>Select a Product</option>
             </select>    
         </fieldset>
@@ -30,8 +30,8 @@
             <label><input type="radio" id="rating5" name="rating" value="5" required>☆☆☆☆☆</label>
         </fieldset>
         <fieldset>
-            <legend for="installDate">Date of Installation</legend>
-                <input type="date" id="installDate" name="installDate" required>
+            <legend>Date of Installation</legend>
+                <label><input type="date" id="installDate" name="installDate" required></label>
         </fieldset>
         <fieldset>
             <legend>Useful Features</legend>
@@ -41,11 +41,11 @@
             <label><input type="checkbox" id="design" name="features" value="design">Design</label>
         </fieldset>
         <fieldset>
-            <legend for="review">Written Review:</legend>
-            <textarea id="review" name="review" rows="6" placeholder=""></textarea>
+            <legend>Written Review:</legend>
+            <label><textarea id="review" name="review" rows="6" placeholder=""></textarea></label>
             <legend>Your Name: <input type="text" id="userName" name="userName" required></legend>
         </fieldset>
-        <input type="submit" value="Post Review">
+        <label><input type="submit" value="Post Review"></label>
     </form>
     </main>
 

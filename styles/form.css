@@ -88,3 +88,14 @@ footer {
     padding: 0.25px;
     border-bottom: 1px solid #2b4c7e;
 }
+
+@media screen and (min-width: 500px) {
+    header {
+        background-color: white;
+        color: black;
+    }
+
+    main {
+        grid-template-columns: 1fr 1fr;
+    }
+}
